@@ -1,0 +1,81 @@
+:root {
+  --primary-color: #409eff;
+  --bg-dark: #141414;
+  --bg-darker: #0a0a0a;
+  --bg-card: #1d1d1d;
+  --bg-card-hover: #262626;
+  --text-primary: #e5eaf3;
+  --text-secondary: #a3a6ad;
+  --border-color: #363637;
+  --success: #67c23a;
+  --warning: #e6a23c;
+  --error: #f56c6c;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.el-menu {
+  border-right: none !important;
+}
+
+.el-card {
+  --el-card-bg-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+
+.markdown-body pre {
+  background: var(--bg-darker) !important;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 8px 0;
+}
+
+.markdown-body code {
+  font-family: 'Fira Code', 'Cascadia Code', monospace;
+  font-size: 13px;
+}
+
+.markdown-body p {
+  margin: 0.5em 0;
+}
+
+.markdown-body ul, .markdown-body ol {
+  padding-left: 2em;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 8px 0;
+}
+
+.markdown-body th, .markdown-body td {
+  border: 1px solid var(--border-color);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.markdown-body th {
+  background: var(--bg-darker);
+}
